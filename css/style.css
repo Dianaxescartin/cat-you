@@ -1,0 +1,209 @@
+/* index.style */
+
+body {
+    background-color: rgb(252, 232, 209);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 8px 32px;
+    font-size: 1.5rem;
+}
+
+#logo-container {
+    text-align: center;
+}
+
+#logo {
+    height: 150px;
+    width: 150px;
+}
+
+#welcome {
+    text-align: justify;
+}
+
+h1 {
+    text-align: center;
+    margin: 24px 0px;
+}
+
+nav {
+    text-align: center;
+    margin: 8px 0px;
+}
+
+#nav-list li {
+    list-style-type: none;   
+    display: inline;
+    line-height: 2;
+    margin: 16px;
+}
+
+h2 {
+    margin: 24px 0px;
+}
+
+p {
+    text-align: justify;
+    line-height: 1;
+}
+
+.cat-you-tip {
+    text-align: justify;
+    background-color: rgb(224, 247, 220);
+    border: 2px solid rgb(255, 121, 112);
+    padding: 16px;
+    margin: 24px;
+}
+
+.strong-cat-you-tip {
+    text-align: center;
+    margin: 8px 0px;
+}
+
+.back-to-top {
+    text-align: right;
+    margin: 16px 0px;
+}
+
+#playtime {
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr;    
+}
+
+#playtime-part1 {
+    padding-right: 24px;
+}
+
+#playtime-part2 {
+    font-size: 1.1rem;
+    border: 8px solid rgb(255, 121, 112);
+    margin: 80px 0px 60px 0px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+#book-info {
+    background-color: white;
+    padding: 16px;
+    width: 220px;
+    margin: 0px auto;
+}
+
+h3 {
+    text-align: center;
+    color: rgb(3, 198, 247);
+    margin: 2px;
+}
+
+#book-cover {
+    height: 250px;
+    width: 150px;
+    display: block;
+    margin: 8px auto;
+}
+
+#label-cat-name {
+    vertical-align: middle;
+    margin-left: 8px;
+}    
+
+#cat-name-input {
+    transform: scale(1.2);
+    margin-left: 16px;
+    margin-right: 16px;
+}
+
+#apply-name-button {
+    border-radius: 8px;
+    box-sizing: border-box;
+    height: 30px;
+    width: 80px;
+    background-color: rgb(224, 247, 220);
+}
+
+#checklist li {
+    list-style-type: none;
+    line-height: 2;
+}
+
+#checklist li label{
+    vertical-align: middle;
+}    
+
+input[type="checkbox"] {
+    transform: scale(1.5);
+    margin-right: 4px;
+}    
+
+#footer {
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+}
+
+
+/* chopper.style */
+
+#chopper-main {
+    margin: 0px 64px;
+}
+
+#chopper-main p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#chopper-main h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 40px;
+}
+
+#chopper-main img {
+    border: 5px solid rgb(255, 121, 112);
+}
+
+#baby-chopper-container {
+    display: flex;
+    align-items: center;
+    margin: 24px 0px;
+}
+
+.baby-chopper-image {
+    height: 300px;
+    width: auto;
+    margin-right: 24px;
+}
+
+#about-chopper-container {
+    display: flex;
+    align-items: center;
+    margin: 24px 0px;
+}
+
+.about-chopper-image {
+    height: 300px;
+    width: auto;
+    margin-left: 24px;
+}
+
+#more-chopper-container {
+    text-align: center;
+}
+
+.more-chopper-image {
+    display: inline-block;
+    height: 300px;
+    width: auto;
+    margin: 0px 24px;
+}
+
+#chopper-message {
+    text-align: center;
+}
+
+#chopper-message p:hover{
+    color: rgb(255, 121, 112);
+}
+
+.chopper-message-image {
+    height: 300px;
+    width: auto;
+}
